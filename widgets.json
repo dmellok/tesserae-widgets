@@ -2046,6 +2046,93 @@
       "source": "https://github.com/dmellok/tesserae-widget-koi-pond"
     },
     {
+      "id": "murmuration",
+      "name": "Murmuration",
+      "description": "Full-bleed starling murmuration: thousands of birds wheeling in a folding cloud over scrub and bare trees, reeds or pylons. Seeded and driven by the clock, so each refresh finds the flock further on; in live mode it flies. 10 palettes incl. 1-bit ink, grayscale and BWRY.",
+      "icon": "ph-bird",
+      "author": {
+        "name": "Kayden D'Mello",
+        "github": "dmellok"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": true,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 3,
+      "folders": [
+        "murmuration"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-murmuration/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "b1178b992fe4019a1ac46a7d2ae6e8d35cf38f750f6efc9cd1c330c369ba2b72"
+      },
+      "source": "https://github.com/dmellok/tesserae-widget-murmuration"
+    },
+    {
+      "id": "zen_garden",
+      "name": "Zen Garden",
+      "description": "Full-bleed, top-down karesansui: raked sand furrows flowing around seeded stones and moss islands, ringed and never crossing. The same garden persists across refreshes; in live mode the rings open outward and the furrows drift. 9 palettes incl. black-ink lines for 1-bit panels.",
+      "icon": "ph-circles-three",
+      "author": {
+        "name": "Kayden D'Mello",
+        "github": "dmellok"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": true,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 3,
+      "folders": [
+        "zen_garden"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-zen-garden/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "ca395c7e64741847a8e37571f2a8ba081f71f8404b3676cb2f80e30c9313547e"
+      },
+      "source": "https://github.com/dmellok/tesserae-widget-zen-garden"
+    },
+    {
+      "id": "ukiyo_waves",
+      "name": "Ukiyo-e Waves",
+      "description": "Full-bleed generative seascape in the manner of Japanese woodblock prints: rolling swell, curling foam crests, mist bands, boats and birds, the sun by day and the moon in its real phase by night. Seeded and moved on by the clock; in live mode it rolls. 11 palettes incl. ink.",
+      "icon": "ph-waves",
+      "author": {
+        "name": "Kayden D'Mello",
+        "github": "dmellok"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": true,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 3,
+      "folders": [
+        "ukiyo_waves"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-ukiyo-waves/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "dcc25872ce69116695e33b2c01eab417f6ac41df64daae1efea703890e7a9396"
+      },
+      "source": "https://github.com/dmellok/tesserae-widget-ukiyo-waves"
+    },
+    {
       "id": "notion",
       "name": "Notion, Tasks, List & Cards",
       "description": "Tasks, a list, or a grid of cards from any Notion database. Detects which columns hold status, date, priority, person and project by type, so it fits databases you already have. Filter by column conditions or to your own items, sort, and group under headings. Several accounts.",
