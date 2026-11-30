@@ -3272,6 +3272,38 @@
       },
       "source": "https://github.com/bfaist/tesserae-widget-pokemon",
       "tesserae_min": "0.340.0"
+    },
+    {
+      "id": "karakeep",
+      "name": "Karakeep",
+      "description": "Read-only Karakeep bookmarks for Tesserae (self-hosted or cloud). Show your newest links, notes, images, PDFs, lists, tags, RSS feeds or search queries as a list or count, with optional tags, summaries, favicons and thumbnails.",
+      "icon": "ph-bookmarks-simple",
+      "author": {
+        "name": "W-Kanzashi",
+        "github": "W-Kanzashi"
+      },
+      "tags": [
+        "utility"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "screenshot_sizes": [
+        "xs",
+        "sm",
+        "md",
+        "lg"
+      ],
+      "extra_screenshot_count": 2,
+      "folders": [
+        "karakeep_core",
+        "karakeep_bookmarks"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/W-Kanzashi/tesserae-widget-karakeep/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "23c09a3922d0678526e8ed8513de003d30fde5d34acf2aa55e682ff3ea8b7bdf"
+      },
+      "source": "https://github.com/W-Kanzashi/tesserae-widget-karakeep"
     }
   ]
 }
