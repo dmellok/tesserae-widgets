@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T00:25:07Z",
+  "fetched_at": "2026-12-01T10:38:32Z",
   "stars": {
     "afl": 0,
     "ai_brief": 0,
@@ -21,6 +21,7 @@
     "comics_strips": 0,
     "commodities": 0,
     "community_demo": 0,
+    "contours": 0,
     "days_until": 0,
     "devref": 1,
     "emby_library_wall": 0,
@@ -48,12 +49,14 @@
     "herbarium_sheet": 0,
     "home_wrapped": 0,
     "hubitat": 0,
+    "jellyfish": 0,
     "koi_pond": 0,
     "london_transport_times": 1,
     "map_poster": 0,
     "markdown_note": 1,
     "meteors_eclipses": 0,
     "month_ahead": 0,
+    "murmuration": 0,
     "muted": 0,
     "myanimelist": 0,
     "news_briefing": 0,
@@ -88,6 +91,7 @@
     "rrr_gig_guide": 0,
     "sky": 1,
     "sky_tonight": 0,
+    "skyline": 0,
     "snow_report": 0,
     "specimen_sheet": 0,
     "spotify": 0,
@@ -101,6 +105,7 @@
     "transport_belgium": 1,
     "trmnl_proxy": 1,
     "twonks": 0,
+    "ukiyo_waves": 0,
     "underway": 0,
     "unifi_clients": 1,
     "unsplash": 0,
@@ -110,6 +115,7 @@
     "wildlife_nearby": 0,
     "xkcd_comic": 0,
     "your_block": 0,
-    "youtube_channel": 0
+    "youtube_channel": 0,
+    "zen_garden": 0
   }
 }
