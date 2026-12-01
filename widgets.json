@@ -567,7 +567,7 @@
     {
       "id": "github",
       "name": "GitHub Widgets",
-      "description": "16-widget bundle: Inbox (every open issue, PR and discussion across your repos, with repos to leave out), hero stats (stars, streak, open PRs, CI, star growth, heatmap, cadence), repo card, PR queue, issue queue, releases, contributions, CI timeline, activity feed. Several accounts at once (GitHub Apps or tokens) via github_core.",
+      "description": "16-widget bundle: Inbox (open issues, PRs and discussions across your repos), hero stats (stars, streak, open PRs, CI, star growth, heatmap, cadence), repo card, PR and issue queues, releases, contributions, CI timeline, activity feed. Several accounts (GitHub Apps or tokens).",
       "icon": "ph-github-logo",
       "author": {
         "name": "Kayden D'Mello",
