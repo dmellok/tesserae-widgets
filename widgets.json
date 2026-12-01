@@ -2133,6 +2133,93 @@
       "source": "https://github.com/dmellok/tesserae-widget-ukiyo-waves"
     },
     {
+      "id": "contours",
+      "name": "Contours",
+      "description": "Full-bleed drifting topographic sheet: contour lines of an imaginary terrain drawn like a fine survey map, with index contours, spot heights and a river. Seeded and moved on by the clock; in live mode the lines breathe and slide. Lines, tints or hachures; 9 palettes incl. ink.",
+      "icon": "ph-mountains",
+      "author": {
+        "name": "Kayden D'Mello",
+        "github": "dmellok"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": true,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 3,
+      "folders": [
+        "contours"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-contours/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "a53337855398d0c8ec024fc41435a3e76db8880670a258ce6d87bf7558e6ca78"
+      },
+      "source": "https://github.com/dmellok/tesserae-widget-contours"
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline",
+      "description": "Full-bleed generative city skyline that keeps the real time of day: layered towers, a clock tower, cranes and an elevated line under a sky that runs dawn to starlit night. Windows light at dusk; in live mode a train crosses and aircraft drift. 10 palettes incl. ink.",
+      "icon": "ph-buildings",
+      "author": {
+        "name": "Kayden D'Mello",
+        "github": "dmellok"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": true,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 3,
+      "folders": [
+        "skyline"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-skyline/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "d644644080917ddf82960c97f7ba95c7dedae489395b33aa365f13c4cda36e6a"
+      },
+      "source": "https://github.com/dmellok/tesserae-widget-skyline"
+    },
+    {
+      "id": "jellyfish",
+      "name": "Jellyfish",
+      "description": "Full-bleed deep-water bloom of jellyfish drawn like a natural-history plate: translucent bells, frilled arms and long trailing tentacles. Seeded and moved on by the clock; in live mode they pulse and swim. 10 palettes incl. 1-bit ink and its white-on-black negative.",
+      "icon": "ph-drop",
+      "author": {
+        "name": "Kayden D'Mello",
+        "github": "dmellok"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": true,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 3,
+      "folders": [
+        "jellyfish"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-jellyfish/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "c2b34fb61b441db25b25338267f3d55c666d032fdcbd9f7419ad1c728142e2c4"
+      },
+      "source": "https://github.com/dmellok/tesserae-widget-jellyfish"
+    },
+    {
       "id": "notion",
       "name": "Notion, Tasks, List & Cards",
       "description": "Tasks, a list, or a grid of cards from any Notion database. Detects which columns hold status, date, priority, person and project by type, so it fits databases you already have. Filter by column conditions or to your own items, sort, and group under headings. Several accounts.",
