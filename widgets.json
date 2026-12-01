@@ -2743,6 +2743,31 @@
       "source": "https://github.com/siilky/tesserae-widget-ha-dual-history"
     },
     {
+      "id": "ha_heat_pump",
+      "name": "Home Assistant, Heat Pump",
+      "description": "Heat-pump compressor status, temperatures, and electricity consumption from Home Assistant.",
+      "icon": "ph-thermometer-hot",
+      "author": {
+        "name": "captSL",
+        "github": "captSL"
+      },
+      "tags": [
+        "home-assistant",
+        "utility"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/captSL/tesserae-heat-pump-widget/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "c95638752917d59eddd4d56e8083080bccbdac030add49d2fe03129af6611e8c"
+      },
+      "source": "https://github.com/captSL/tesserae-heat-pump-widget"
+    },
+    {
       "id": "ha_ukraine_alarm",
       "name": "Home Assistant, Ukraine Alarm",
       "description": "Current alerts for one region of Ukraine from the Home Assistant Ukraine Alarm integration: every active alert with its start time, above an alert timeline of up to 48 hours. Alert types can be hidden. Requires HA Core.",
