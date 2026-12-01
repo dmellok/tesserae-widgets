@@ -601,9 +601,9 @@
         "github_streak"
       ],
       "release": {
-        "version": "0.5.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-github/archive/refs/tags/v0.5.0.tar.gz",
-        "sha256": "0b099ef3904d943ce3eb4057c757366a4f5748f13717323d955e77735577e9e1"
+        "version": "0.5.1",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-github/archive/refs/tags/v0.5.1.tar.gz",
+        "sha256": "e5fc4a05fd3066d7b42d77a3e2822e6737561afa76925fcb22a2931b3eb9a41e"
       },
       "source": "https://github.com/dmellok/tesserae-widget-github",
       "tesserae_min": "0.463.0",
