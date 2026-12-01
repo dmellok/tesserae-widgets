@@ -567,7 +567,7 @@
     {
       "id": "github",
       "name": "GitHub Widgets",
-      "description": "15-widget bundle: Inbox (every open issue, PR and discussion across your repos, with repos to leave out), hero stats (stars, streak, open PRs, CI, star growth, heatmap, cadence), repo card, PR queue, releases, contributions, CI timeline, activity feed. Token via github_core.",
+      "description": "16-widget bundle: Inbox (open issues, PRs and discussions across your repos), hero stats (stars, streak, open PRs, CI, star growth, heatmap, cadence), repo card, PR and issue queues, releases, contributions, CI timeline, activity feed. Several accounts (GitHub Apps or tokens).",
       "icon": "ph-github-logo",
       "author": {
         "name": "Kayden D'Mello",
@@ -591,6 +591,7 @@
         "github_contributions",
         "github_core",
         "github_inbox",
+        "github_issue_queue",
         "github_pr_count",
         "github_pr_queue",
         "github_releases",
@@ -600,11 +601,12 @@
         "github_streak"
       ],
       "release": {
-        "version": "0.4.1",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-github/archive/refs/tags/v0.4.1.tar.gz",
-        "sha256": "a7952ae04fa47e37bcdcbe302f63b0387a138b31e41c6f8b75a70652799797e5"
+        "version": "0.5.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-github/archive/refs/tags/v0.5.0.tar.gz",
+        "sha256": "0b099ef3904d943ce3eb4057c757366a4f5748f13717323d955e77735577e9e1"
       },
       "source": "https://github.com/dmellok/tesserae-widget-github",
+      "tesserae_min": "0.463.0",
       "extra_screenshot_count": 7
     },
     {
