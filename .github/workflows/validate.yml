@@ -5,11 +5,16 @@
 #      is under the host's 4 MiB download cap.
 #   3. Every screenshot path declared in screenshot_sizes exists as a
 #      PNG under screenshots/<id>/<size>.png.
-#   4. A single-widget tarball's embedded plugin.json agrees with the
-#      catalog on kind and version. The host refuses the install when it
-#      doesn't, so catching it here is the difference between a red PR
-#      and a user hitting "Install failed". Bundles are skipped because
-#      the host skips them too (each folder carries its own version).
+#   4. A widget or plugin tarball has a layout the host can install:
+#      plugin.json at the root (or inside the one wrapping folder), or a
+#      bundle in which every root folder is a plugin folder. A stray
+#      folder beside the plugin (scripts/, docs/, .github/) makes the
+#      host refuse the install, whether or not the entry lists folders.
+#   5. A single plugin's embedded plugin.json agrees with the catalog on
+#      kind and version. The host refuses the install when it doesn't,
+#      so catching it here is the difference between a red PR and a user
+#      hitting "Install failed". Bundles are skipped because the host
+#      skips them too (each folder carries its own version).
 name: Validate catalog
 
 on:
@@ -18,6 +23,7 @@ on:
       - 'widgets.json'
       - 'schema/**'
       - 'screenshots/**'
+      - '.github/workflows/validate.yml'
   push:
     branches: [main]
 
@@ -38,7 +44,7 @@ jobs:
       - name: Validate catalog
         run: |
           python <<'PY'
-          import hashlib, io, json, re, sys, tarfile
+          import hashlib, io, json, re, sys, tarfile, tempfile
           from pathlib import Path
           import jsonschema, requests
 
@@ -63,44 +69,119 @@ jobs:
               )
               sys.exit(1)
 
-          def read_root_manifest(buf: bytes) -> dict | None:
-              """The plugin.json sitting at the tarball root, after one
-              GitHub-style envelope folder is unwrapped."""
-              with tarfile.open(fileobj=io.BytesIO(buf), mode="r:*") as tar:
-                  members = [m for m in tar.getmembers() if m.isfile()]
-                  names = [m.name for m in members]
-                  top_dirs = sorted({n.split("/", 1)[0] for n in names if "/" in n})
-                  prefix = top_dirs[0] + "/" if len(top_dirs) == 1 and all("/" in n for n in names) else ""
-                  for m in members:
-                      if m.name == prefix + "plugin.json":
-                          f = tar.extractfile(m)
-                          if f is None:
-                              return None
-                          return json.loads(f.read().decode("utf-8"))
-              return None
+          class LayoutRefused(Exception):
+              """The host would refuse to install this archive."""
 
 
-          def detect_layout(buf: bytes, primary_id: str) -> list[str]:
-              """Mirror app/marketplace.py's _detect_layout: unwrap one
-              GitHub-style envelope, then either single-widget (top-level
-              has plugin.json) or bundle (subfolders each have one)."""
-              with tarfile.open(fileobj=io.BytesIO(buf), mode="r:*") as tar:
-                  names = [m.name for m in tar.getmembers() if not m.isdir()]
-              top_dirs = sorted({n.split("/", 1)[0] for n in names if "/" in n})
-              prefix = ""
-              # Single wrapping dir + nothing else at root
-              if len(top_dirs) == 1 and all("/" in n for n in names):
-                  prefix = top_dirs[0] + "/"
-              stripped = [n[len(prefix):] for n in names]
-              # Single widget: plugin.json directly under prefix
-              if "plugin.json" in stripped:
-                  return [primary_id]
-              # Bundle: subdirs each containing plugin.json
-              folders = set()
-              for n in stripped:
-                  if "/" in n and n.endswith("/plugin.json") and n.count("/") == 1:
-                      folders.add(n.split("/", 1)[0])
-              return sorted(folders)
+          def detect_layout(extract_dir: Path, primary_id: str) -> dict[str, Path]:
+              """Port of _detect_layout in the host's app/marketplace.py, kept
+              line-for-line so the two agree on every archive. It works on the
+              extracted tree, as the host does, and returns {folder_id: path}:
+
+                * single plugin: plugin.json at the root, or inside the one
+                  folder that is the only thing at the root (the GitHub
+                  <repo>-<tag>/ envelope). Installed under the catalog id.
+                * bundle: no plugin.json there, so EVERY folder at that level
+                  must be a plugin folder with its own plugin.json. Dot-folders
+                  count (a .github/ beside the plugins is refused); loose files
+                  such as README.md are ignored.
+
+              Anything else raises LayoutRefused with the host's message."""
+              root = extract_dir
+              if not (root / "plugin.json").exists():
+                  top_entries = list(root.iterdir())
+                  top_dirs = [p for p in top_entries if p.is_dir()]
+                  if len(top_entries) == 1 and len(top_dirs) == 1:
+                      root = top_dirs[0]
+
+              if (root / "plugin.json").exists():
+                  return {primary_id: root}
+
+              subfolders = sorted(p for p in root.iterdir() if p.is_dir())
+              if not subfolders:
+                  raise LayoutRefused(
+                      "could not find plugin.json in the tarball (looked at the extract "
+                      "root, a single wrapping folder, and any subfolders)"
+                  )
+              layout: dict[str, Path] = {}
+              for sub in subfolders:
+                  if not (sub / "plugin.json").exists():
+                      raise LayoutRefused(
+                          f"bundle subfolder {sub.name!r} is missing plugin.json. With no "
+                          "plugin.json at the archive root the host installs the archive as "
+                          "a bundle, and every folder at the root must then be a plugin "
+                          "folder. Move plugin.json and the plugin's files to the repo "
+                          f"root, or keep {sub.name!r} out of the release archive "
+                          "(export-ignore in .gitattributes)"
+                      )
+                  layout[sub.name] = sub
+              return layout
+
+
+          def check_plugin_archive(body: bytes, w: dict) -> list[str]:
+              """Run the host's install-time checks on a widget/plugin archive
+              (not themes) and return what it would refuse, as messages.
+
+              Mirrors Marketplace.install in app/marketplace.py from extraction
+              onwards: extract with tarfile's "data" filter into a fresh empty
+              directory, detect the layout, compare it with the declared
+              folders, then read every plugin folder's plugin.json. Nothing from
+              the archive is imported or run. Not mirrored: validating each
+              plugin.json against the host's plugin.schema.json, which this repo
+              does not carry."""
+              wid = w["id"]
+              rel = w["release"]
+              with tempfile.TemporaryDirectory() as tmp:
+                  extract_dir = Path(tmp) / "unpacked"
+                  extract_dir.mkdir()
+                  try:
+                      with tarfile.open(fileobj=io.BytesIO(body), mode="r:*") as tar:
+                          tar.extractall(extract_dir, filter="data")
+                  except (tarfile.TarError, OSError) as err:
+                      return [f"{wid}: could not extract release tarball: {err}"]
+                  try:
+                      layout = detect_layout(extract_dir, wid)
+                  except LayoutRefused as err:
+                      return [f"{wid}: the host refuses this archive: {err}"]
+
+                  # Catalog-declared folders must match the tarball exactly.
+                  # When folders is omitted the host trusts the detected set.
+                  if w.get("folders") is not None:
+                      declared = sorted(set(w["folders"]))
+                      actual = sorted(layout)
+                      if declared != actual:
+                          return [f"{wid}: declared folders {declared} but tarball contains {actual}"]
+
+                  problems = []
+                  is_bundle = len(layout) > 1 or wid not in layout
+                  for folder_id, folder_path in layout.items():
+                      try:
+                          manifest = json.loads((folder_path / "plugin.json").read_text(encoding="utf-8"))
+                      except (OSError, ValueError) as err:
+                          problems.append(f"{wid}: embedded plugin.json in {folder_id!r} is invalid: {err}")
+                          continue
+                      if not isinstance(manifest, dict):
+                          problems.append(f"{wid}: embedded plugin.json in {folder_id!r} must be a JSON object")
+                          continue
+                      # Single plugin: the embedded manifest must agree with the
+                      # catalog on kind and version. Bundles are exempt, as on
+                      # the host (each folder carries its own kind and version).
+                      if is_bundle:
+                          continue
+                      embedded_version = str(manifest.get("version", ""))
+                      if embedded_version != rel["version"]:
+                          problems.append(
+                              f"{wid}: catalog says version={rel['version']!r} but the tarball's "
+                              f"plugin.json declares {embedded_version!r}. The host refuses this "
+                              f"install; tag the release after bumping plugin.json."
+                          )
+                      embedded_kind = str(manifest.get("kind", ""))
+                      if embedded_kind != w["kind"]:
+                          problems.append(
+                              f"{wid}: catalog says kind={w['kind']!r} but the tarball's "
+                              f"plugin.json declares {embedded_kind!r}."
+                          )
+                  return problems
 
           failures = []
           for w in index.get("widgets", []):
@@ -151,48 +232,15 @@ jobs:
                       f"got {actual_sha[:12]}...)"
                   )
                   continue
-              # Single widget: the embedded manifest must agree with the
-              # catalog. Mirrors app/marketplace.py's install-time check,
-              # which raises InstallRefused on a mismatch; without this a
-              # bad entry merges green and fails on every user's machine.
-              if w.get("kind") != "theme" and "folders" not in w:
-                  try:
-                      manifest = read_root_manifest(body)
-                  except Exception as err:
-                      manifest = None
-                      failures.append(f"{wid}: could not read plugin.json from tarball: {err}")
-                  if manifest is not None:
-                      embedded_version = str(manifest.get("version", ""))
-                      if embedded_version != rel["version"]:
-                          failures.append(
-                              f"{wid}: catalog says version={rel['version']!r} but the tarball's "
-                              f"plugin.json declares {embedded_version!r}. The host refuses this "
-                              f"install; tag the release after bumping plugin.json."
-                          )
-                      embedded_kind = str(manifest.get("kind", ""))
-                      if embedded_kind != w["kind"]:
-                          failures.append(
-                              f"{wid}: catalog says kind={w['kind']!r} but the tarball's "
-                              f"plugin.json declares {embedded_kind!r}."
-                          )
-
-              # Bundle: catalog-declared folders must match tarball.
-              # Skip for kind=theme: theme tarballs are flat <id>.json +
-              # <id>.css pairs, not plugin folders, so detect_layout
-              # (which looks for plugin.json) would always report an
-              # empty layout. Theme tarballs get their own pair-based
-              # claim check in the kind=theme block below.
-              if "folders" in w and w.get("kind") != "theme":
-                  declared = sorted(w["folders"])
-                  try:
-                      actual = detect_layout(body, wid)
-                  except Exception as err:
-                      failures.append(f"{wid}: could not detect tarball layout: {err}")
-                      continue
-                  if declared != actual:
-                      failures.append(
-                          f"{wid}: declared folders {declared} but tarball contains {actual}"
-                      )
+              # Widget or plugin archive: run the host's install-time checks,
+              # with or without a declared folders list. An archive the host
+              # refuses (a stray folder beside the plugin, a manifest that
+              # disagrees with the catalog) merges green without this and
+              # then fails on every user's machine. Themes are flat
+              # <id>.json + <id>.css pairs, not plugin folders, and get their
+              # own pair-based check in the kind=theme block below.
+              if w.get("kind") != "theme":
+                  failures.extend(check_plugin_archive(body, w))
               # Theme: every <id>.json at the envelope root has a
               # matching <id>.css, each manifest id matches its file
               # stem, and each CSS targets [data-theme="<id>"]. Packs
