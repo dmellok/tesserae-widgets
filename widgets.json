@@ -2601,9 +2601,9 @@
         "overhead_scene"
       ],
       "release": {
-        "version": "0.14.1",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-overhead/archive/refs/tags/v0.14.1.tar.gz",
-        "sha256": "6837fb7591451e451127c8b98426ff3385ed38986872e7a7f8bd8eccb7632748"
+        "version": "0.14.2",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-overhead/archive/refs/tags/v0.14.2.tar.gz",
+        "sha256": "1e5490b98c5b3cf926233b04eec681d6558e10f0094141797c4fc63aa4795e62"
       },
       "source": "https://github.com/dmellok/tesserae-widget-overhead",
       "tesserae_min": "0.463.0"
