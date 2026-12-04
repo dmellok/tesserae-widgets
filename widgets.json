@@ -2761,9 +2761,9 @@
         "lg"
       ],
       "release": {
-        "version": "0.1.0",
-        "tarball_url": "https://github.com/captSL/tesserae-heat-pump-widget/archive/refs/tags/v0.1.0.tar.gz",
-        "sha256": "c95638752917d59eddd4d56e8083080bccbdac030add49d2fe03129af6611e8c"
+        "version": "0.2.0",
+        "tarball_url": "https://github.com/captSL/tesserae-heat-pump-widget/archive/refs/tags/v0.2.0.tar.gz",
+        "sha256": "dbc8e3e804ff061834e787a84e8ff30bec3703d42853e718425c272d3640104c"
       },
       "source": "https://github.com/captSL/tesserae-heat-pump-widget"
     },
