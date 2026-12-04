@@ -3299,9 +3299,9 @@
         "karakeep_bookmarks"
       ],
       "release": {
-        "version": "0.1.1",
-        "tarball_url": "https://github.com/W-Kanzashi/tesserae-widget-karakeep/archive/refs/tags/v0.1.1.tar.gz",
-        "sha256": "e2b378d1736b1bc1333e76be887bf2811bfa44556fb23354218165ba2e2350d8"
+        "version": "0.1.2",
+        "tarball_url": "https://github.com/W-Kanzashi/tesserae-widget-karakeep/archive/refs/tags/v0.1.2.tar.gz",
+        "sha256": "2d4d8beb146ba315ad65b8c55feebe977d5ce3d1016b7035e074e86efd1d7230"
       },
       "source": "https://github.com/W-Kanzashi/tesserae-widget-karakeep"
     }
