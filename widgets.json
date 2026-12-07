@@ -3505,6 +3505,34 @@
         "sha256": "2d4d8beb146ba315ad65b8c55feebe977d5ce3d1016b7035e074e86efd1d7230"
       },
       "source": "https://github.com/W-Kanzashi/tesserae-widget-karakeep"
+    },
+    {
+      "id": "iss_tracker",
+      "name": "ISS World Tracker",
+      "description": "Where the ISS is right now on NASA's Blue Marble map for this month, its ground track for the next orbits, and when it next passes over your place. From NASA JSC's public ISS ephemeris (no API key), with optional toilet tank levels from NASA's ISS Live! telemetry.",
+      "icon": "ph-globe-hemisphere-west",
+      "author": {
+        "name": "Mantich0ra",
+        "github": "Mantich0ra"
+      },
+      "tags": [
+        "utility"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "screenshot_sizes": [
+        "lg",
+        "md",
+        "sm",
+        "xs"
+      ],
+      "extra_screenshot_count": 2,
+      "release": {
+        "version": "0.3.0",
+        "tarball_url": "https://github.com/Mantich0ra/tesserae-widget-iss-tracker/archive/refs/tags/v0.3.0.tar.gz",
+        "sha256": "b040834d9cf405553aab7475f4bec94dd67e5d6f2004fe07904452900647464a"
+      },
+      "source": "https://github.com/Mantich0ra/tesserae-widget-iss-tracker"
     }
   ]
 }
