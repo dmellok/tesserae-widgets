@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T13:11:47Z",
+  "fetched_at": "2026-12-07T15:00:08Z",
   "stars": {
     "afl": 0,
     "ai_brief": 0,
@@ -43,13 +43,16 @@
     "google_album": 0,
     "gradient": 0,
     "ha_dual_history": 0,
+    "ha_heat_pump": 0,
     "ha_ukraine_alarm": 0,
     "ha_weather": 2,
     "health_summary": 1,
     "herbarium_sheet": 0,
     "home_wrapped": 0,
     "hubitat": 0,
+    "iss_tracker": 0,
     "jellyfish": 0,
+    "karakeep": 0,
     "koi_pond": 0,
     "london_transport_times": 1,
     "map_poster": 0,
