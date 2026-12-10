@@ -298,9 +298,9 @@
         "calendar_schedule"
       ],
       "release": {
-        "version": "0.13.4",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-calendar-schedule/archive/refs/tags/v0.13.4.tar.gz",
-        "sha256": "90f4a88fab9ee79c129eed249cf3c77715cbfab6fdf4cb2e717a9ffd04389fbc"
+        "version": "0.14.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-calendar-schedule/archive/refs/tags/v0.14.0.tar.gz",
+        "sha256": "3cc44f9c1f11aaf49a9c11fee1898c9166e8c3df9b62aa7f2149c5ab5e13ae73"
       },
       "source": "https://github.com/dmellok/tesserae-widget-calendar-schedule"
     },
@@ -3070,9 +3070,9 @@
         "tide_clock"
       ],
       "release": {
-        "version": "0.1.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-tide-clock/archive/refs/tags/v0.1.0.tar.gz",
-        "sha256": "9603cef74488b281412d650d17d3a1397e055429e0a4a655566152f338240532"
+        "version": "0.2.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-tide-clock/archive/refs/tags/v0.2.0.tar.gz",
+        "sha256": "b0542ba3bbbaac172e704a9c27f2d1f5c0cd0e9d1c5ccc0a90644e7d2753bb30"
       },
       "source": "https://github.com/dmellok/tesserae-widget-tide-clock"
     },
