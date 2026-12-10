@@ -2718,6 +2718,32 @@
       "tesserae_min": "0.463.0"
     },
     {
+      "id": "ha_csg_energy",
+      "name": "Home Assistant, China Southern Grid",
+      "description": "Daily electricity usage, monthly totals, and last month's issued bill for homes in mainland China. Uses Home Assistant and supports configurable chart thresholds.",
+      "icon": "ph-lightning",
+      "author": {
+        "name": "Charm",
+        "github": "charmmmz"
+      },
+      "tags": [
+        "home-assistant"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "release": {
+        "version": "0.3.1",
+        "tarball_url": "https://github.com/charmmmz/tesserae-widget-ha-csg-energy/archive/refs/tags/v0.3.1.tar.gz",
+        "sha256": "0ba4bf4bb68455e8b88b847c9d4c3b8963e288349039c32ff95fd968122ba742"
+      },
+      "source": "https://github.com/charmmmz/tesserae-widget-ha-csg-energy",
+      "tesserae_min": "0.513.0"
+    },
+    {
       "id": "ha_dual_history",
       "name": "Home Assistant, Dual History",
       "description": "History graph of a Home Assistant entity (6 hours to 7 days) beside its current value and an optional second entity's value; on a touch panel a tap switches the graph between the two. Configurable labels, icons, number formats, graph size and value position. Requires HA Core.",
