@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T15:00:08Z",
+  "fetched_at": "2026-12-11T14:50:27Z",
   "stars": {
     "afl": 0,
     "ai_brief": 0,
@@ -42,6 +42,7 @@
     "goodreads_shelf": 0,
     "google_album": 0,
     "gradient": 0,
+    "ha_csg_energy": 0,
     "ha_dual_history": 0,
     "ha_heat_pump": 0,
     "ha_ukraine_alarm": 0,
