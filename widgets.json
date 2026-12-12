@@ -3588,6 +3588,31 @@
         "sha256": "67a66712e96811a0932f25fb3b5f392d83e122690b036b8169073abc9d36ee3f"
       },
       "source": "https://github.com/dmellok/tesserae-widget-office-quotes"
+    },
+    {
+      "id": "kino_berlin",
+      "name": "Kino Berlin",
+      "description": "The films showing in Berlin's cinemas from Berlin.de, each with its poster, genre, running time, age rating and a short summary. All cinemas, or chosen ones with their next shows.",
+      "icon": "ph-popcorn",
+      "author": {
+        "name": "Matti Riemer",
+        "github": "mattiri"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "release": {
+        "version": "0.4.1",
+        "tarball_url": "https://github.com/mattiri/tesserae-kino-berlin/archive/refs/tags/v0.4.1.tar.gz",
+        "sha256": "fb2fe880f5c4510523a6f5421ac91ca14368e062661c9ee1214a24f7399d5911"
+      },
+      "source": "https://github.com/mattiri/tesserae-kino-berlin"
     }
-  ]
+]
 }
