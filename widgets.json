@@ -670,7 +670,7 @@
     {
       "id": "google_album",
       "name": "Google Photos Shared Albums",
-      "description": "Photo carousel from Google Photos albums shared by link, full bleed, with no Google account or API key. Mix up to 10 albums in a cell. Orientation filter, random or sequential rotation, four scaling modes, caption and sequence overlays. Skips videos by default.",
+      "description": "Photo carousel from Google Photos albums shared by link, full bleed, with no Google account or API key. Mix up to 10 albums in a cell. Orientation filter, random or sequential rotation, four scaling modes. Caption with date, place and album name in any corner.",
       "icon": "ph-google-photos-logo",
       "author": {
         "name": "Kayden D'Mello",
@@ -689,9 +689,9 @@
         "picture_google_album"
       ],
       "release": {
-        "version": "0.7.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-google-album/archive/refs/tags/v0.7.0.tar.gz",
-        "sha256": "acd6957d8665559023c88ba520b290a54e4d6ef77bfad8279c6786ad26b555a8"
+        "version": "0.8.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-google-album/archive/refs/tags/v0.8.0.tar.gz",
+        "sha256": "407577ce4a27e2fd4f4469cacc227c9bee3ec244b7376e83f73ea5c03c51236b"
       },
       "source": "https://github.com/dmellok/tesserae-widget-google-album",
       "tesserae_min": "0.512.0"
