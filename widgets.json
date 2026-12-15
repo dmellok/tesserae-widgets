@@ -3588,6 +3588,35 @@
         "sha256": "67a66712e96811a0932f25fb3b5f392d83e122690b036b8169073abc9d36ee3f"
       },
       "source": "https://github.com/dmellok/tesserae-widget-office-quotes"
+    },
+    {
+      "id": "puzzle_of_the_day",
+      "name": "Puzzle of the day",
+      "description": "A new family puzzle every day or week, written by Claude or OpenAI with your own API key. First up, Wordgram: unjumble a nine-letter word from a 3x3 grid, with a hint. Each puzzle is made once and shared by every panel; an admin page swaps in a new one.",
+      "icon": "ph-puzzle-piece",
+      "author": {
+        "name": "Carl Partridge",
+        "github": "partridgeworks"
+      },
+      "tags": [
+        "utility"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 1,
+      "folders": [
+        "puzzle_of_the_day"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "ddedcb5b9c92c37512257dcfdaac7b227f5f9ee44c3304527edaded91ad0e3a5"
+      },
+      "source": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day"
     }
   ]
 }
