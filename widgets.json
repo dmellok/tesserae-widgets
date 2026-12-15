@@ -3612,9 +3612,9 @@
         "puzzle_of_the_day"
       ],
       "release": {
-        "version": "0.1.0",
-        "tarball_url": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day/archive/refs/tags/v0.1.0.tar.gz",
-        "sha256": "ddedcb5b9c92c37512257dcfdaac7b227f5f9ee44c3304527edaded91ad0e3a5"
+        "version": "0.2.0",
+        "tarball_url": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day/archive/refs/tags/v0.2.0.tar.gz",
+        "sha256": "8d9c6b8d30380cda06024c20c65194ef3ebb99dbddf4c5297557058507b30272"
       },
       "source": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day"
     }
