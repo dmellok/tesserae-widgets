@@ -3608,9 +3608,9 @@
         "lg"
       ],
       "release": {
-        "version": "0.4.1",
-        "tarball_url": "https://github.com/mattiri/tesserae-kino-berlin/archive/refs/tags/v0.4.1.tar.gz",
-        "sha256": "fb2fe880f5c4510523a6f5421ac91ca14368e062661c9ee1214a24f7399d5911"
+        "version": "0.4.2",
+        "tarball_url": "https://github.com/mattiri/tesserae-kino-berlin/archive/refs/tags/v0.4.2.tar.gz",
+        "sha256": "bc2e59f7acb5a3f33e2066c185940577e8502ade53a0a0074ee5c7e19df9cf8c"
       },
       "source": "https://github.com/mattiri/tesserae-kino-berlin"
     }
