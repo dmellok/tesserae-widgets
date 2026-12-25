@@ -298,9 +298,9 @@
         "calendar_schedule"
       ],
       "release": {
-        "version": "0.14.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-calendar-schedule/archive/refs/tags/v0.14.0.tar.gz",
-        "sha256": "3cc44f9c1f11aaf49a9c11fee1898c9166e8c3df9b62aa7f2149c5ab5e13ae73"
+        "version": "0.14.1",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-calendar-schedule/archive/refs/tags/v0.14.1.tar.gz",
+        "sha256": "ac700d1568d894fd30ac7feaa5cda2ad758cb8182835f163a96e811bc176fad6"
       },
       "source": "https://github.com/dmellok/tesserae-widget-calendar-schedule"
     },
@@ -883,9 +883,9 @@
         "picture_immich"
       ],
       "release": {
-        "version": "0.7.1",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-immich/archive/refs/tags/v0.7.1.tar.gz",
-        "sha256": "12bc7201037c0d503fb9a4376a9da6a4d1b07d628db443dbe1e2f06a77bc837f"
+        "version": "0.8.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-immich/archive/refs/tags/v0.8.0.tar.gz",
+        "sha256": "2dad605d312c0f177113439fbfc62893db65a1adbe1188069d6c1022a4ad5009"
       },
       "source": "https://github.com/dmellok/tesserae-widget-immich",
       "tesserae_min": "0.512.0"
@@ -2506,9 +2506,9 @@
         "backyard_birds"
       ],
       "release": {
-        "version": "0.20.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-backyard-birds/archive/refs/tags/v0.20.0.tar.gz",
-        "sha256": "a0402d8f18f11dbde0e357b66fbb19e9910aabbeb2020f4488846ee2cfeff250"
+        "version": "0.21.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-backyard-birds/archive/refs/tags/v0.21.0.tar.gz",
+        "sha256": "ed36797f6b7e696a6a75e634b709419c12e0b19ea5da20e1037e161caa467e8c"
       },
       "source": "https://github.com/dmellok/tesserae-widget-backyard-birds"
     },
