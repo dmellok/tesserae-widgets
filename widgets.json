@@ -3617,6 +3617,31 @@
         "sha256": "8d9c6b8d30380cda06024c20c65194ef3ebb99dbddf4c5297557058507b30272"
       },
       "source": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day"
+    },
+    {
+      "id": "kino_berlin",
+      "name": "Kino Berlin",
+      "description": "The films showing in Berlin's cinemas from Berlin.de, each with its poster, genre, running time, age rating and a short summary. All cinemas, or chosen ones with their next shows.",
+      "icon": "ph-popcorn",
+      "author": {
+        "name": "Matti Riemer",
+        "github": "mattiri"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "release": {
+        "version": "0.4.2",
+        "tarball_url": "https://github.com/mattiri/tesserae-kino-berlin/archive/refs/tags/v0.4.2.tar.gz",
+        "sha256": "bc2e59f7acb5a3f33e2066c185940577e8502ade53a0a0074ee5c7e19df9cf8c"
+      },
+      "source": "https://github.com/mattiri/tesserae-kino-berlin"
     }
   ]
 }
