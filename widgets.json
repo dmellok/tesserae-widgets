@@ -1669,9 +1669,9 @@
         "sky_tonight"
       ],
       "release": {
-        "version": "0.1.2",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-sky-tonight/archive/refs/tags/v0.1.2.tar.gz",
-        "sha256": "1d6534407837b6de64ab877902e2130bd50163f8e5456057df9346cf84f8732a"
+        "version": "0.1.3",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-sky-tonight/archive/refs/tags/v0.1.3.tar.gz",
+        "sha256": "b08455fe420d98a8284f3ad46ca7dc231385910a0227001383e3aa7f99a829e2"
       },
       "source": "https://github.com/dmellok/tesserae-widget-sky-tonight"
     },
@@ -3070,9 +3070,9 @@
         "tide_clock"
       ],
       "release": {
-        "version": "0.2.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-tide-clock/archive/refs/tags/v0.2.0.tar.gz",
-        "sha256": "b0542ba3bbbaac172e704a9c27f2d1f5c0cd0e9d1c5ccc0a90644e7d2753bb30"
+        "version": "0.2.1",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-tide-clock/archive/refs/tags/v0.2.1.tar.gz",
+        "sha256": "26c0a12a78c86f20b31d0c245ad63a87ec9fb9c5d640be972ed6905c8d2f85ac"
       },
       "source": "https://github.com/dmellok/tesserae-widget-tide-clock"
     },
