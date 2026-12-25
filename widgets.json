@@ -3642,6 +3642,37 @@
         "sha256": "bc2e59f7acb5a3f33e2066c185940577e8502ade53a0a0074ee5c7e19df9cf8c"
       },
       "source": "https://github.com/mattiri/tesserae-kino-berlin"
+    },
+    {
+      "id": "ubibot",
+      "name": "UbiBot",
+      "description": "UbiBot sensor readings (WS1, WS1 Pro and others) from the UbiBot cloud API. UbiBot Sensor shows the latest readings; UbiBot History shows one reading over 1-7 days as daily low/high candles or an hourly line. Needs a channel ID and its read-only API key.",
+      "icon": "ph-thermometer-simple",
+      "author": {
+        "name": "rajivnarayan",
+        "github": "rajivnarayan"
+      },
+      "tags": [
+        "weather",
+        "utility"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 1,
+      "folders": [
+        "ubibot",
+        "ubibot_history"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/rajivnarayan/tesserae-widget-ubibot/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "026390c41be13020973a35d65149e863bf9611bf5612e01f3fbe85dbebdc3175"
+      },
+      "source": "https://github.com/rajivnarayan/tesserae-widget-ubibot"
     }
   ]
 }
