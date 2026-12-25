@@ -420,8 +420,8 @@
     },
     {
       "id": "emby_library_wall",
-      "name": "Emby, Library Wall",
-      "description": "Compact colour poster wall that separates watched or replaying media from first-time continue watching and recently added titles.",
+      "name": "Jellyfin / Emby, Library Wall",
+      "description": "A compact 3 × 2 poster wall for a Jellyfin or Emby user. Show recent watches, viewing progress, upcoming episodes and new additions.",
       "icon": "ph-film-strip",
       "author": {
         "name": "Charm",
@@ -437,16 +437,16 @@
         "lg"
       ],
       "release": {
-        "version": "0.3.13",
-        "tarball_url": "https://github.com/charmmmz/tesserae-widget-emby-library-wall/archive/refs/tags/v0.3.13.tar.gz",
-        "sha256": "68343a06ef86c96be97b8d48a0527e0d062db897778657fde9200c50856ffeea"
+        "version": "0.4.0",
+        "tarball_url": "https://github.com/charmmmz/tesserae-widget-emby-library-wall/archive/refs/tags/v0.4.0.tar.gz",
+        "sha256": "8c2a4460d7bde65af2163c52ac8821aa9b03740032d9e0d25173f909d1e43c20"
       },
       "source": "https://github.com/charmmmz/tesserae-widget-emby-library-wall"
     },
     {
       "id": "emby_poster",
-      "name": "Home Assistant, Emby Poster",
-      "description": "Cinema-style Emby now-playing poster for prioritized Home Assistant players, with metadata, locally cached artwork, and rating badges. Accurate IMDb and Rotten Tomatoes scores require the Emby Rating Sync plugin.",
+      "name": "Jellyfin / Emby, Now Playing Poster",
+      "description": "Cinema-style now-playing poster with artwork and ratings. Follow a Jellyfin or Emby user or device directly, or choose Home Assistant players in priority order.",
       "icon": "ph-film-strip",
       "author": {
         "name": "Charm",
@@ -463,9 +463,9 @@
         "lg"
       ],
       "release": {
-        "version": "0.3.14",
-        "tarball_url": "https://github.com/charmmmz/tesserae-widget-emby-poster/archive/refs/tags/v0.3.14.tar.gz",
-        "sha256": "db03da39d295e07f0c31b4c77c18b0a12f1f26db60e605e3ca792f928f629e53"
+        "version": "0.4.0",
+        "tarball_url": "https://github.com/charmmmz/tesserae-widget-emby-poster/archive/refs/tags/v0.4.0.tar.gz",
+        "sha256": "7743b2ad6dc2a4111cccc2e22a32872e24e6d13018aea6246ed78d6f15d8fa4f"
       },
       "source": "https://github.com/charmmmz/tesserae-widget-emby-poster"
     },
@@ -2601,9 +2601,9 @@
         "overhead_scene"
       ],
       "release": {
-        "version": "0.14.2",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-overhead/archive/refs/tags/v0.14.2.tar.gz",
-        "sha256": "1e5490b98c5b3cf926233b04eec681d6558e10f0094141797c4fc63aa4795e62"
+        "version": "0.15.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-overhead/archive/refs/tags/v0.15.0.tar.gz",
+        "sha256": "b5845eb736d0ac8ec8ba8a134c9efe9bbe1c3384a6337f77a2c2b814db2d05c9"
       },
       "source": "https://github.com/dmellok/tesserae-widget-overhead",
       "tesserae_min": "0.463.0"
@@ -3590,6 +3590,60 @@
       "source": "https://github.com/dmellok/tesserae-widget-office-quotes"
     },
     {
+      "id": "puzzle_of_the_day",
+      "name": "Puzzle of the day",
+      "description": "A new family puzzle every day or week, written by Claude or OpenAI with your own API key. First up, Wordgram: unjumble a nine-letter word from a 3x3 grid, with a hint. Each puzzle is made once and shared by every panel; an admin page swaps in a new one.",
+      "icon": "ph-puzzle-piece",
+      "author": {
+        "name": "Carl Partridge",
+        "github": "partridgeworks"
+      },
+      "tags": [
+        "utility"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 1,
+      "folders": [
+        "puzzle_of_the_day"
+      ],
+      "release": {
+        "version": "0.2.0",
+        "tarball_url": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day/archive/refs/tags/v0.2.0.tar.gz",
+        "sha256": "8d9c6b8d30380cda06024c20c65194ef3ebb99dbddf4c5297557058507b30272"
+      },
+      "source": "https://github.com/partridgeworks/tesserae-widget-puzzle-of-the-day"
+    },
+    {
+      "id": "kino_berlin",
+      "name": "Kino Berlin",
+      "description": "The films showing in Berlin's cinemas from Berlin.de, each with its poster, genre, running time, age rating and a short summary. All cinemas, or chosen ones with their next shows.",
+      "icon": "ph-popcorn",
+      "author": {
+        "name": "Matti Riemer",
+        "github": "mattiri"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "release": {
+        "version": "0.4.2",
+        "tarball_url": "https://github.com/mattiri/tesserae-kino-berlin/archive/refs/tags/v0.4.2.tar.gz",
+        "sha256": "bc2e59f7acb5a3f33e2066c185940577e8502ade53a0a0074ee5c7e19df9cf8c"
+      },
+      "source": "https://github.com/mattiri/tesserae-kino-berlin"
+    },
+    {
       "id": "ubibot",
       "name": "UbiBot",
       "description": "UbiBot sensor readings (WS1, WS1 Pro and others) from the UbiBot cloud API. UbiBot Sensor shows the latest readings; UbiBot History shows one reading over 1-7 days as daily low/high candles or an hourly line. Needs a channel ID and its read-only API key.",
@@ -3604,6 +3658,7 @@
       ],
       "kind": "widget",
       "tesserae_compat": "1.x",
+      "official": false,
       "screenshot_sizes": [
         "lg"
       ],
