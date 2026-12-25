@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T02:22:10Z",
+  "fetched_at": "2026-12-25T22:43:42Z",
   "stars": {
     "afl": 0,
     "ai_brief": 0,
@@ -54,6 +54,7 @@
     "iss_tracker": 0,
     "jellyfish": 0,
     "karakeep": 0,
+    "kino_berlin": 0,
     "koi_pond": 0,
     "london_transport_times": 1,
     "map_poster": 0,
@@ -88,6 +89,7 @@
     "print_blueprint": 0,
     "prusalink": 0,
     "public_holiday_countdown": 0,
+    "puzzle_of_the_day": 0,
     "qr_code": 0,
     "quakes_nearby": 0,
     "rain_radar": 0,
@@ -110,6 +112,7 @@
     "transport_belgium": 1,
     "trmnl_proxy": 1,
     "twonks": 0,
+    "ubibot": 0,
     "ukiyo_waves": 0,
     "underway": 0,
     "unifi_clients": 1,
