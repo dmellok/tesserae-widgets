@@ -3697,9 +3697,9 @@
         "constellations"
       ],
       "release": {
-        "version": "0.1.4",
-        "tarball_url": "https://github.com/mattiri/tesserae-constellations/archive/refs/tags/v0.1.4.tar.gz",
-        "sha256": "cd81ff7c6ddc1f62527f1b88b68e4914d05ec5cf17d9dfe7b37e292955f644e8"
+        "version": "0.1.5",
+        "tarball_url": "https://github.com/mattiri/tesserae-constellations/archive/refs/tags/v0.1.5.tar.gz",
+        "sha256": "f3d1dafde6f95c721ab0d138852efc9f7f33d936e10c8650e7dcb3e646cd4d4a"
       },
       "source": "https://github.com/mattiri/tesserae-constellations"
     }
