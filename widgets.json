@@ -298,9 +298,9 @@
         "calendar_schedule"
       ],
       "release": {
-        "version": "0.14.1",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-calendar-schedule/archive/refs/tags/v0.14.1.tar.gz",
-        "sha256": "ac700d1568d894fd30ac7feaa5cda2ad758cb8182835f163a96e811bc176fad6"
+        "version": "0.15.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-calendar-schedule/archive/refs/tags/v0.15.0.tar.gz",
+        "sha256": "efa5bdc0c6909abc8f8ab0af2f7411a46517b551db09e2fd34f13c07da8f29be"
       },
       "source": "https://github.com/dmellok/tesserae-widget-calendar-schedule"
     },
