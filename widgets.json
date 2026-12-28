@@ -3316,6 +3316,7 @@
       ],
       "kind": "widget",
       "tesserae_compat": "1.x",
+      "tesserae_min": "0.513.0",
       "official": false,
       "screenshot_sizes": [
         "xs",
@@ -3328,9 +3329,9 @@
         "bin_day"
       ],
       "release": {
-        "version": "0.2.0",
-        "tarball_url": "https://github.com/DanielLShaw/tesserae-bin-day/archive/refs/tags/v0.2.0.tar.gz",
-        "sha256": "cd8f1c11832e1397a4d57f5f2e46ea1d31a9660765aeb995588d79b5d34231b5"
+        "version": "1.0.0",
+        "tarball_url": "https://github.com/DanielLShaw/tesserae-bin-day/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "5f52d3cceb0d857abe16ffa6e921e35bf9cd05e60a0b2bf5786e3c47fc4a8d4d"
       },
       "source": "https://github.com/DanielLShaw/tesserae-bin-day"
     },
