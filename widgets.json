@@ -470,6 +470,66 @@
       "source": "https://github.com/charmmmz/tesserae-widget-emby-poster"
     },
     {
+      "id": "fact_card",
+      "name": "Fact Card",
+      "description": "An article on a card: the Wikipedia's article of the day or a random one it calls worth reading, or an article from wikis you enter once in the settings, each with its lead picture and a topic. Optional summaries from an AI.",
+      "icon": "ph-lightbulb",
+      "author": {
+        "name": "mattiri",
+        "github": "mattiri"
+      },
+      "tags": [
+        "utility",
+        "news"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg",
+        "md",
+        "sm",
+        "xs"
+      ],
+      "extra_screenshot_count": 3,
+      "release": {
+        "version": "0.8.2",
+        "tarball_url": "https://github.com/mattiri/tesserae-fact-card/archive/refs/tags/v0.8.2.tar.gz",
+        "sha256": "7913302a495014befb707657165509ae13079c5a6767b6f3ba651b9a304d2d23"
+      },
+      "source": "https://github.com/mattiri/tesserae-fact-card"
+    },
+    {
+      "id": "fact_card",
+      "name": "Fact Card",
+      "description": "An article on a card: the Wikipedia's article of the day or a random one it calls worth reading, or an article from wikis you enter once in the settings, each with its lead picture and a topic. Optional summaries from an AI.",
+      "icon": "ph-lightbulb",
+      "author": {
+        "name": "mattiri",
+        "github": "mattiri"
+      },
+      "tags": [
+        "utility",
+        "news"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg",
+        "md",
+        "sm",
+        "xs"
+      ],
+      "extra_screenshot_count": 3,
+      "release": {
+        "version": "0.8.2",
+        "tarball_url": "https://github.com/mattiri/tesserae-fact-card/archive/refs/tags/v0.8.2.tar.gz",
+        "sha256": "7913302a495014befb707657165509ae13079c5a6767b6f3ba651b9a304d2d23"
+      },
+      "source": "https://github.com/mattiri/tesserae-fact-card"
+    },
+    {
       "id": "f1",
       "name": "Formula 1",
       "description": "Race weekend timetable, last race podium, next-round countdown with circuit silhouette, and current driver standings. 5-widget bundle. Data from the Jolpica Ergast-compatible F1 API (no key required).",
