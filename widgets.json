@@ -3693,9 +3693,9 @@
         "lg"
       ],
       "release": {
-        "version": "0.4.1",
-        "tarball_url": "https://github.com/mattiri/tesserae-bvg-departures/archive/refs/tags/v0.4.1.tar.gz",
-        "sha256": "e4c31f0374c86edc862bb8759fd89f3cdf7a92faa49c8acfdb0e3272df15758d"
+        "version": "0.5.0",
+        "tarball_url": "https://github.com/mattiri/tesserae-bvg-departures/archive/refs/tags/v0.5.0.tar.gz",
+        "sha256": "343a22cc26e28ee2834a1fe12ae38471dd1309c167183b535eb54f32b3bb0e39"
       },
       "source": "https://github.com/mattiri/tesserae-bvg-departures"
     }
