@@ -130,7 +130,7 @@
     {
       "id": "apple_album",
       "name": "iCloud Shared Albums",
-      "description": "Photo carousel from a public iCloud Shared Album link. Single-widget bundle. Uses reverse-engineered Apple Shared Album endpoints, undocumented but stable for ~10 years. No API key needed.",
+      "description": "Show photos from a public iCloud Shared Album. Split view can pair two portraits or landscapes in Random mode. Uses Apple’s undocumented shared album endpoints. No API key needed.",
       "icon": "ph-apple-logo",
       "author": {
         "name": "Kayden D'Mello",
@@ -149,9 +149,9 @@
         "picture_apple_album"
       ],
       "release": {
-        "version": "0.5.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-apple-album/archive/refs/tags/v0.5.0.tar.gz",
-        "sha256": "89564fc72146f096069d1fd727b46b1317f14c6ecdc98a6b90e307ff9f6c19a1"
+        "version": "0.6.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-apple-album/archive/refs/tags/v0.6.0.tar.gz",
+        "sha256": "8d6abb2079b2274ed636a62a046c496a370683cd34a8502d97da17f4e01e596f"
       },
       "source": "https://github.com/dmellok/tesserae-widget-apple-album",
       "tesserae_min": "0.512.0"
@@ -862,7 +862,7 @@
     {
       "id": "picture_immich",
       "name": "Picture, Immich",
-      "description": "Full-bleed Immich photos with multi-library admin. Per cell: today's memory, a random photo, or several albums and tags matched Any or Every, with an orientation filter. API keys encrypted at rest. Transcodes HEIC server-side.",
+      "description": "Show memories, random photos or a selection from Immich albums and tags. Keep a photo or Split view pair until a chosen time each day. Optionally use saved face boxes to keep people in the crop when filling the frame. Supports multiple libraries and HEIC.",
       "icon": "ph-images-square",
       "icon_asset": "picture_immich.svg",
       "author": {
@@ -883,9 +883,9 @@
         "picture_immich"
       ],
       "release": {
-        "version": "0.8.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-immich/archive/refs/tags/v0.8.0.tar.gz",
-        "sha256": "2dad605d312c0f177113439fbfc62893db65a1adbe1188069d6c1022a4ad5009"
+        "version": "0.9.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-immich/archive/refs/tags/v0.9.0.tar.gz",
+        "sha256": "4da9a381f86a283b5eaf7e704d3dab62a8b8062b74509c334c6a1c557489e839"
       },
       "source": "https://github.com/dmellok/tesserae-widget-immich",
       "tesserae_min": "0.512.0"
