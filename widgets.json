@@ -3673,6 +3673,35 @@
         "sha256": "026390c41be13020973a35d65149e863bf9611bf5612e01f3fbe85dbebdc3175"
       },
       "source": "https://github.com/rajivnarayan/tesserae-widget-ubibot"
+    },
+    {
+      "id": "constellations",
+      "name": "Constellations",
+      "description": "The sky as a night chart in the look of paperlesspaper's frame app: one constellation picked out in yellow, the Milky Way, the planets and the Moon, with a card naming the season and the direction to look. A zodiac view shows one constellation alone. No API key, no network call.",
+      "icon": "ph-star-four",
+      "author": {
+        "name": "Matti Riemer",
+        "github": "mattiri"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 4,
+      "folders": [
+        "constellations"
+      ],
+      "release": {
+        "version": "0.1.4",
+        "tarball_url": "https://github.com/mattiri/tesserae-constellations/archive/refs/tags/v0.1.4.tar.gz",
+        "sha256": "cd81ff7c6ddc1f62527f1b88b68e4914d05ec5cf17d9dfe7b37e292955f644e8"
+      },
+      "source": "https://github.com/mattiri/tesserae-constellations"
     }
   ]
 }
