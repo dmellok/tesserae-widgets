@@ -3782,9 +3782,9 @@
       ],
       "extra_screenshot_count": 2,
       "release": {
-        "version": "0.3.0",
-        "tarball_url": "https://github.com/plinders/tesserae-widget-ns-trains/archive/refs/tags/v0.3.0.tar.gz",
-        "sha256": "4ed48c2d276c94d30a51f92f1fa9bd9196d5af4f847b97241727ab2d39008096"
+        "version": "0.3.1",
+        "tarball_url": "https://github.com/plinders/tesserae-widget-ns-trains/archive/refs/tags/v0.3.1.tar.gz",
+        "sha256": "d376a8b14e8c5b655842fccf14fdf2b3445418e059dfbc99b444d823da963533"
       },
       "source": "https://github.com/plinders/tesserae-widget-ns-trains"
     }
