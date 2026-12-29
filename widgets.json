@@ -2536,11 +2536,38 @@
         "backyard_birds"
       ],
       "release": {
-        "version": "0.21.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-backyard-birds/archive/refs/tags/v0.21.0.tar.gz",
-        "sha256": "ed36797f6b7e696a6a75e634b709419c12e0b19ea5da20e1037e161caa467e8c"
+        "version": "0.22.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-backyard-birds/archive/refs/tags/v0.22.0.tar.gz",
+        "sha256": "f415a4add1f7e876ef5add1a1a73b9aa151489c4174fdb0f6f99c9e68f5a8abd"
       },
-      "source": "https://github.com/dmellok/tesserae-widget-backyard-birds"
+      "source": "https://github.com/dmellok/tesserae-widget-backyard-birds",
+      "native": {
+        "faces": [
+          "card",
+          "square",
+          "page",
+          "large"
+        ],
+        "glass": [
+          "lcd",
+          "ink2",
+          "ink4",
+          "ink6"
+        ],
+        "looks": [
+          "Cream",
+          "Black"
+        ],
+        "tesserae_min": "0.585.0",
+        "renderer": [
+          "place",
+          "fade",
+          "cutout",
+          "layouts",
+          "fade_out_first",
+          "tabular"
+        ]
+      }
     },
     {
       "id": "specimen_sheet",
@@ -2631,12 +2658,33 @@
         "overhead_scene"
       ],
       "release": {
-        "version": "0.15.0",
-        "tarball_url": "https://github.com/dmellok/tesserae-widget-overhead/archive/refs/tags/v0.15.0.tar.gz",
-        "sha256": "b5845eb736d0ac8ec8ba8a134c9efe9bbe1c3384a6337f77a2c2b814db2d05c9"
+        "version": "0.16.0",
+        "tarball_url": "https://github.com/dmellok/tesserae-widget-overhead/archive/refs/tags/v0.16.0.tar.gz",
+        "sha256": "4957578c7421f56514f98d792dd6eb5a8f365a0cc2dec0bad05d5c8ff473d44c"
       },
       "source": "https://github.com/dmellok/tesserae-widget-overhead",
-      "tesserae_min": "0.463.0"
+      "tesserae_min": "0.463.0",
+      "native": {
+        "faces": [
+          "card",
+          "square",
+          "page",
+          "large"
+        ],
+        "glass": [
+          "lcd",
+          "ink2",
+          "ink4",
+          "ink6"
+        ],
+        "tesserae_min": "0.585.0",
+        "renderer": [
+          "place",
+          "fade",
+          "cutout",
+          "tabular"
+        ]
+      }
     },
     {
       "id": "underway",
