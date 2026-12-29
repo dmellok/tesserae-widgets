@@ -54,6 +54,16 @@ jobs:
           schema = json.loads((root / "schema" / "marketplace.schema.json").read_text())
           jsonschema.validate(index, schema)
 
+          first_position = {}
+          for position, entry in enumerate(index["widgets"], start=1):
+              wid = entry["id"]
+              if wid in first_position:
+                  sys.exit(
+                      f"widgets.json: duplicate id {wid!r} at entries "
+                      f"{first_position[wid]} and {position}"
+                  )
+              first_position[wid] = position
+
           # Non-ASCII characters stay literal in this file. A contributor whose
           # tooling re-serialises the catalog with ensure_ascii=True rewrites
           # em-dashes, ellipses and accented names across entries their PR never
