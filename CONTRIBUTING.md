@@ -89,6 +89,31 @@ no widget sandbox yet.
 See `schema/marketplace.schema.json` for the full contract, including
 the closed list of supported tags.
 
+## Native faces
+
+Add a `native` summary to the widget entry only when the tagged tarball
+ships the scenes. It must match the `native.faces` declarations in the
+released `plugin.json`, including any display widgets in a bundle. A face
+is scene JSON only. No widget code runs on the screen.
+
+```json
+{
+  "native": {
+    "faces": ["card", "square", "page", "large"],
+    "glass": ["lcd", "ink2", "ink4", "ink6"],
+    "looks": ["Cream", "Black"],
+    "tesserae_min": "0.585.0",
+    "renderer": ["place", "fade", "cutout"]
+  }
+}
+```
+
+List each scene name once across looks and include every supported glass.
+Omit `looks` for unnamed faces. Otherwise copy the variant names, default
+first. Set `native.tesserae_min` to the first server that can list and feed
+the faces. Leave the web widget's own minimum at the top level.
+Optional `renderer` names screen features, without guessing a firmware version.
+
 ## Theme entries (`kind: theme`)
 
 Themes are even simpler than widgets: one CSS file + one tiny manifest
