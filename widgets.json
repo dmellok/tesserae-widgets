@@ -3758,6 +3758,35 @@
         "sha256": "f3d1dafde6f95c721ab0d138852efc9f7f33d936e10c8650e7dcb3e646cd4d4a"
       },
       "source": "https://github.com/mattiri/tesserae-constellations"
+    },
+    {
+      "id": "ns_trains",
+      "name": "NS Trains",
+      "description": "The next Dutch trains between two NS stations, or a station's departure board, with delays, platform changes, cancellations, disruptions and planned works. Needs your own NS API key. Unofficial, not made or endorsed by NS.",
+      "icon": "ph-train",
+      "author": {
+        "name": "plinders",
+        "github": "plinders"
+      },
+      "tags": [
+        "transit"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg",
+        "md",
+        "sm",
+        "xs"
+      ],
+      "extra_screenshot_count": 2,
+      "release": {
+        "version": "0.3.0",
+        "tarball_url": "https://github.com/plinders/tesserae-widget-ns-trains/archive/refs/tags/v0.3.0.tar.gz",
+        "sha256": "4ed48c2d276c94d30a51f92f1fa9bd9196d5af4f847b97241727ab2d39008096"
+      },
+      "source": "https://github.com/plinders/tesserae-widget-ns-trains"
     }
   ]
 }
