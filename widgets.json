@@ -3834,6 +3834,35 @@
         "sha256": "0f3a3e5073bd45180e7942625d79f88090a6bad2884ecbb6cee89ee9b3f5bbdf"
       },
       "source": "https://github.com/assetfeed/tesserae-finance-mood"
+    },
+    {
+      "id": "ns_trains",
+      "name": "NS Trains",
+      "description": "The next Dutch trains between two NS stations, or a station's departure board, with delays, platform changes, cancellations, disruptions and planned works. Needs your own NS API key. Unofficial, not made or endorsed by NS.",
+      "icon": "ph-train",
+      "author": {
+        "name": "plinders",
+        "github": "plinders"
+      },
+      "tags": [
+        "transit"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg",
+        "md",
+        "sm",
+        "xs"
+      ],
+      "extra_screenshot_count": 2,
+      "release": {
+        "version": "0.3.1",
+        "tarball_url": "https://github.com/plinders/tesserae-widget-ns-trains/archive/refs/tags/v0.3.1.tar.gz",
+        "sha256": "d376a8b14e8c5b655842fccf14fdf2b3445418e059dfbc99b444d823da963533"
+      },
+      "source": "https://github.com/plinders/tesserae-widget-ns-trains"
     }
   ]
 }
