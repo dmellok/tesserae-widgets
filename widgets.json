@@ -3806,6 +3806,34 @@
         "sha256": "f3d1dafde6f95c721ab0d138852efc9f7f33d936e10c8650e7dcb3e646cd4d4a"
       },
       "source": "https://github.com/mattiri/tesserae-constellations"
+    },
+    {
+      "id": "finance_mood",
+      "name": "Finance, Mood",
+      "description": "Daily mentions and sentiment (0-100) for up to four tickers, with a week of bars. Needs an AssetFeed API key. On the free AssetFeed plan, history covers 7 days. One value per UTC day, so the date is shown and may be a couple of days old.",
+      "icon": "ph-chats-circle",
+      "author": {
+        "name": "AssetFeed",
+        "github": "assetfeed"
+      },
+      "tags": [
+        "finance"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg",
+        "md",
+        "sm",
+        "xs"
+      ],
+      "release": {
+        "version": "0.1.0",
+        "tarball_url": "https://github.com/assetfeed/tesserae-finance-mood/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "0f3a3e5073bd45180e7942625d79f88090a6bad2884ecbb6cee89ee9b3f5bbdf"
+      },
+      "source": "https://github.com/assetfeed/tesserae-finance-mood"
     }
   ]
 }
