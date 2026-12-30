@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T16:25:49Z",
+  "fetched_at": "2026-12-30T03:24:56Z",
   "stars": {
     "afl": 0,
     "ai_brief": 0,
@@ -33,6 +33,7 @@
     "f1": 0,
     "fact_card": 0,
     "finance": 0,
+    "finance_mood": 0,
     "fish_plate": 0,
     "flight_status": 0,
     "football": 0,
@@ -72,6 +73,7 @@
     "news_hackaday": 0,
     "news_illustrated": 0,
     "notion": 0,
+    "ns_trains": 0,
     "octoprint": 0,
     "office_quotes": 0,
     "openrouter_usage": 0,
