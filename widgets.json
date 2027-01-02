@@ -3407,9 +3407,9 @@
         "bin_day"
       ],
       "release": {
-        "version": "1.0.0",
-        "tarball_url": "https://github.com/DanielLShaw/tesserae-bin-day/archive/refs/tags/v1.0.0.tar.gz",
-        "sha256": "5f52d3cceb0d857abe16ffa6e921e35bf9cd05e60a0b2bf5786e3c47fc4a8d4d"
+        "version": "1.0.1",
+        "tarball_url": "https://github.com/DanielLShaw/tesserae-bin-day/archive/refs/tags/v1.0.1.tar.gz",
+        "sha256": "4acba5897b2074fa18a637169bcf62579f5be17becc700ac59f89b4b05bb586e"
       },
       "source": "https://github.com/DanielLShaw/tesserae-bin-day"
     },
