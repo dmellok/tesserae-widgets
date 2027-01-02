@@ -562,6 +562,35 @@
       "source": "https://github.com/dmellok/tesserae-widget-finance"
     },
     {
+      "id": "floppy_media",
+      "name": "Floppy, Media",
+      "description": "What you last played in your own Floppy (music, films, series, podcasts, books and more), a random pick or a pick of the day from the titles you track there, or your most played artists and albums. Covers are loaded on the server; the token stays there.",
+      "icon": "ph-music-notes",
+      "author": {
+        "name": "Matti Riemer",
+        "github": "mattiri"
+      },
+      "tags": [
+        "media"
+      ],
+      "kind": "widget",
+      "tesserae_compat": "1.x",
+      "official": false,
+      "screenshot_sizes": [
+        "lg"
+      ],
+      "extra_screenshot_count": 4,
+      "folders": [
+        "floppy_media"
+      ],
+      "release": {
+        "version": "0.1.1",
+        "tarball_url": "https://github.com/mattiri/tesserae-floppy/archive/refs/tags/v0.1.1.tar.gz",
+        "sha256": "b60ff3f0416b3ac4a2f3c14f34c285ea19d9bb8e42c7b13f1acc9e4b99311cec"
+      },
+      "source": "https://github.com/mattiri/tesserae-floppy"
+    },
+    {
       "id": "football",
       "name": "Football Bundle",
       "description": "Two football widgets on ESPN's public scoreboard + standings APIs. Match (next / last / live for your team) and Table (league standings or World Cup group blocks). Supports World Cup, Champions League, Premier League, La Liga, Bundesliga, Serie A, MLS, A-League.",
